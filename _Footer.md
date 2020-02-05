@@ -21,3 +21,7 @@ _斜体_\
 > > 第一层嵌套
 > > > 第二层嵌套
 ----
+![RUNOOB 图标](http://static.runoob.com/images/runoob-logo.png)
+
+![RUNOOB 图标](http://static.runoob.com/images/runoob-logo.png "RUNOOB")
+----
