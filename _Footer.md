@@ -22,11 +22,11 @@ _斜体_\
 `---`  
 ----
 ## 超链接
-([超链接名](超链接地址 "超链接title"))  
+`[超链接名](超链接地址 "超链接title")`  
 title可加可不加  
 [简书](http://jianshu.com)  
 [百度](http://baidu.com)  
-<a href="https://www.jianshu.com/u/1f5ac0cf6a8b" target="_blank">简书</a>
+`<a href="https://www.jianshu.com/u/1f5ac0cf6a8b" target="_blank">简书</a>`
 
 
 ----
